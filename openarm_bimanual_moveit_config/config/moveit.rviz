@@ -1,6 +1,6 @@
 Panels:
   - Class: rviz_common/Displays
-    Help Height: 138
+    Help Height: 70
     Name: Displays
     Property Tree Widget:
       Expanded:
@@ -8,7 +8,7 @@ Panels:
         - /MotionPlanning1/Scene Robot1
         - /MotionPlanning1/Planning Request1
       Splitter Ratio: 0.5
-    Tree Height: 254
+    Tree Height: 70
   - Class: rviz_common/Help
     Name: Help
   - Class: rviz_common/Views
@@ -41,7 +41,7 @@ Visualization Manager:
       Class: moveit_rviz_plugin/MotionPlanning
       Enabled: true
       Move Group Namespace: ""
-      MoveIt_Allow_Approximate_IK: false
+      MoveIt_Allow_Approximate_IK: true
       MoveIt_Allow_External_Program: false
       MoveIt_Allow_Replanning: false
       MoveIt_Allow_Sensor_Positioning: false
@@ -127,10 +127,6 @@ Visualization Manager:
             Show Axes: false
             Show Trail: false
             Value: true
-          openarm_left_link8:
-            Alpha: 1
-            Show Axes: false
-            Show Trail: false
           openarm_left_right_finger:
             Alpha: 1
             Show Axes: false
@@ -190,10 +186,6 @@ Visualization Manager:
             Show Axes: false
             Show Trail: false
             Value: true
-          openarm_right_link8:
-            Alpha: 1
-            Show Axes: false
-            Show Trail: false
           openarm_right_right_finger:
             Alpha: 1
             Show Axes: false
@@ -224,9 +216,9 @@ Visualization Manager:
         Colliding Link Color: 255; 0; 0
         Goal State Alpha: 1
         Goal State Color: 20; 93; 250
-        Interactive Marker Size: 0
+        Interactive Marker Size: 0.20000000298023224
         Joint Violation Color: 255; 0; 255
-        Planning Group: upper_body
+        Planning Group: left_arm
         Query Goal State: true
         Query Start State: false
         Show Workspace: false
@@ -308,10 +300,6 @@ Visualization Manager:
             Show Axes: false
             Show Trail: false
             Value: true
-          openarm_left_link8:
-            Alpha: 1
-            Show Axes: false
-            Show Trail: false
           openarm_left_right_finger:
             Alpha: 1
             Show Axes: false
@@ -371,10 +359,6 @@ Visualization Manager:
             Show Axes: false
             Show Trail: false
             Value: true
-          openarm_right_link8:
-            Alpha: 1
-            Show Axes: false
-            Show Trail: false
           openarm_right_right_finger:
             Alpha: 1
             Show Axes: false
@@ -430,8 +414,7 @@ Visualization Manager:
 Window Geometry:
   Displays:
     collapsed: false
-  Width: 1280
-  Height: 720
+  Height: 829
   Help:
     collapsed: false
   Hide Left Dock: false
@@ -440,8 +423,9 @@ Window Geometry:
     collapsed: false
   MotionPlanning - Trajectory Slider:
     collapsed: false
-  QMainWindow State: 000000ff00000000fd00000001000000000000036a000006f0fc0200000005fb00000044004d006f00740069006f006e0050006c0061006e006e0069006e00670020002d0020005400720061006a006500630074006f0072007900200053006c00690064006500720000000000ffffffff0000007000fffffffb000000100044006900730070006c0061007900730100000069000001ec0000017800fffffffb0000001c004d006f00740069006f006e0050006c0061006e006e0069006e006701000002610000036f0000028e00fffffffb0000000800480065006c0070000000029a0000006e000000cf00fffffffb0000000a0056006900650077007301000005dc0000017d0000012300ffffff0000096a000006f000000004000000040000000800000008fc0000000100000002000000010000000a0054006f006f006c00730100000000ffffffff0000000000000000
+  QMainWindow State: 000000ff00000000fd0000000100000000000001c9000002e7fc0200000005fb00000044004d006f00740069006f006e0050006c0061006e006e0069006e00670020002d0020005400720061006a006500630074006f0072007900200053006c00690064006500720000000000ffffffff0000003f00fffffffb000000100044006900730070006c006100790073010000003b000000c7000000c700fffffffb0000001c004d006f00740069006f006e0050006c0061006e006e0069006e00670100000108000001740000016900fffffffb0000000800480065006c0070000000029a0000006e0000006e00fffffffb0000000a005600690065007700730100000282000000a0000000a000ffffff00000331000002e700000004000000040000000800000008fc0000000100000002000000010000000a0054006f006f006c00730100000000ffffffff0000000000000000
   Views:
     collapsed: false
-  X: 0
-  Y: 64
+  Width: 1280
+  X: -26
+  Y: 59
